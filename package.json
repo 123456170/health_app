@@ -1,0 +1,14 @@
+{
+  "name": "healthcare-app",
+  "version": "1.0.0",
+  "description": "Healthcare App - Student Task Management System",
+  "scripts": {
+    "setup": "cd server && npm install && cd ../client && npm install",
+    "server": "cd server && npm start",
+    "client": "cd client && npm start",
+    "dev": "concurrently \"npm run server\" \"npm run client\""
+  },
+  "keywords": ["healthcare", "task-management", "student", "app"],
+  "author": "Your Name",
+  "license": "MIT"
+}
